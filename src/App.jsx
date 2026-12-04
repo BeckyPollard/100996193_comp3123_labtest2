@@ -1,4 +1,5 @@
 import {useState, useEffect} from "react";
+import WeatherDisplay from './components/WeatherDisplay';
 
 const App = () => {
   const [city, setCity] = useState("Toronto");
@@ -38,7 +39,7 @@ const App = () => {
   }, []);
 
   return (
-    <div>
+    <main>
       <h1>Weather App</h1>
       <form onSubmit={fetchWeather}>
         <input
@@ -54,12 +55,8 @@ const App = () => {
 
       {error && <p>{error}</p>}
 
-      {weather && (
-        <div>
-          <p>Temp: {Math.round(weather.main.temp)}°C</p>
-        </div>
-      )}
-    </div>
+      {weather && <WeatherDisplay weather={weather} />}
+    </main>
   );
 };
 
