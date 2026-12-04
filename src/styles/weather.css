@@ -4,6 +4,7 @@
   padding: 20px;
   background: #fff;
   text-align: center;
+  text-transform: capitalize;
 
   p {
     outline: solid 1px #c8e5ff;
