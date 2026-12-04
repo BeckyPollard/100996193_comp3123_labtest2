@@ -2,6 +2,11 @@
 
 <img width="500" alt="App preview" src="https://github.com/user-attachments/assets/f741386c-2785-4bc6-80cc-6b2394228e3a" />
 
+## Live Netlify Deployment
+[![Netlify Status](https://api.netlify.com/api/v1/badges/5d763da3-6c13-4521-8934-075360da89f6/deploy-status)](https://app.netlify.com/projects/comp3123-labtest2/deploys)
+
+https://comp3123-labtest2.netlify.app/
+
 ## API Used
 [Open Weather](https://openweathermap.org/api)
 
