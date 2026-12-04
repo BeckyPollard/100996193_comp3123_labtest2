@@ -14,7 +14,7 @@ const ClockDisplay = () => {
     return () => clockSubscription.unsubscribe();
   }, []);
 
-  return <p>Local Time: {currentTime}</p>;
+  return <p id='clock'>Local Time: {currentTime}</p>;
 };
 
 export default ClockDisplay;
