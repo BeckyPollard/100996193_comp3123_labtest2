@@ -1,6 +1,5 @@
 import {useState, useEffect} from "react";
-import {interval} from 'rxjs'; // https://rxjs.dev/api
-import {map} from 'rxjs/operators'; // https://rxjs.dev/api/index/function/map
+import ClockDisplay from './components/ClockDisplay';
 import WeatherDisplay from './components/WeatherDisplay';
 
 const App = () => {
@@ -8,22 +7,11 @@ const App = () => {
   const [weather, setWeather] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const [currentTime, setCurrentTime] = useState(new Date().toLocaleTimeString());
 
   const apiKey = import.meta.env.VITE_WEATHER_API_KEY;
 
-  useEffect(() => {
-    const clockSubscription = interval(1000)
-      .pipe(map(() => new Date().toLocaleTimeString()))
-      .subscribe((timeString) => {
-        setCurrentTime(timeString);
-      });
-
-    return () => clockSubscription.unsubscribe();
-  }, []);
-
   const fetchWeather = async (e) => {
-    e.preventDefault(); // stop form submit from reloading
+    e?.preventDefault(); // stop form submit from reloading
 
     setLoading(true);
     setError("");
@@ -39,6 +27,7 @@ const App = () => {
 
       const data = await response.json();
       setWeather(data);
+      console.log(data);
     } catch(err) {
       setError(err.message);
       setWeather(null);
@@ -54,7 +43,7 @@ const App = () => {
   return (
     <main>
       <h1>Weather App</h1>
-      <p>Local Time: {currentTime}</p>
+      <ClockDisplay />
       <form onSubmit={fetchWeather}>
         <input
           type="text"
