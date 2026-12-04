@@ -1,0 +1,17 @@
+#report {
+  outline: solid 2px #c8e5ff;
+  border-radius: 10px;
+  padding: 20px;
+  background: #fff;
+  text-align: center;
+
+  p {
+    outline: solid 1px #c8e5ff;
+    border-radius: 10px;
+    padding: 10px;
+
+    &:not(:last-of-type) {
+      margin-bottom: 20px;
+    }
+  }
+}

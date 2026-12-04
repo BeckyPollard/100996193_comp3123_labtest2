@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Coiny&display=swap');
+
+:root {
+  font-family: sans-serif;
+  color: #666;
+}
+
+h1, h2 {
+  font-family: "Coiny", system-ui;
+  text-align: center;
+  color: #42a7ff;
+}
+h1 {
+  font-size: 50px;
+}
+h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}

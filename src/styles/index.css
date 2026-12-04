@@ -1,0 +1,26 @@
+@import 'reset.css';
+@import 'typography.css';
+@import 'clock.css';
+@import 'weather.css';
+
+:root {
+  background: #c8e5ff;
+}
+
+main {
+  margin: 20px auto;
+  max-width: 800px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #fffdf5;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+
+  input {
+    margin-right: 10px;
+  }
+}
