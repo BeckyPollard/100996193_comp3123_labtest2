@@ -3,6 +3,7 @@
 *.zip
 *.rar
 *.txt
+.env
 node_modules/
 dist/
 build/
